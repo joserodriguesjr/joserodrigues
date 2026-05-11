@@ -1,0 +1,13 @@
+{
+  "[html]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "vscode.html-language-features",
+    "editor.suggest.insertMode": "replace"
+  },
+  "[js]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "biomejs.biome"
+  },
+  "biome.enabled": true,
+  "biome.lsp.bin": "/nix/store/9j7af5z6mk8hhbsfa29kqykbkkwc79jp-biome--40biomejs-2Fbiome-402.2.6/bin/biome"
+}

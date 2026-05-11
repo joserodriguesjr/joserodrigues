@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Sobre mim</title>
+  <link
+    href="[https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap](https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap)"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Definir tema antes de carregar a página para evitar flicker -->
+  <script>
+    const savedTheme = localStorage.getItem("tema") || "light";
+    document.documentElement.setAttribute("data-theme", savedTheme);
+  </script>
+</head>
+
+<body>
+  <script src="nav.js"></script>
+
+  <main class="content">
+    <h2>Olá! Meu nome é Jose Rodrigues</h2>
+    <p>
+      Tenho 23 anos, sou engenheiro de software desde 2022, mas minha paixão pela área começou muito antes, quando
+      brincava com o <strong>GameMaker Studio</strong>.
+    </p>
+    <p>
+      Hoje trabalho no <strong>Sicredi</strong> como dev e também desenvolvo projetos pessoais. Minha stack favorita é
+      <strong>Java com Spring</strong>, devido à robustez e previsibilidade.
+    </p>
+    <p>
+      No meu tempo livre, gosto de mestrar campanhas de RPG e ler livros de terror - adoro como os
+      personagens criam soluções mirabolantes para problemas impossíveis. Uso como inspiração para as histórias que
+      escrevo.
+    </p>
+
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/joserodriguesjr/" target="_blank" class="linkedin-btn">
+        <span>Conecte-se comigo no LinkedIn</span>
+      </a>
+    </div>
+  </main>
+
+</body>
+
+</html>

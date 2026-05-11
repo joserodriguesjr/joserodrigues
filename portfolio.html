@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Definir tema antes de carregar a página para evitar flicker -->
+  <script>
+    const savedTheme = localStorage.getItem("tema") || "light";
+    document.documentElement.setAttribute("data-theme", savedTheme);
+  </script>
+</head>
+
+<body>
+  <script src="nav.js"></script>
+
+  <main class="content">
+    <h2>Projetos</h2>
+
+    <div class="project-item">
+      <h3>Folha</h3>
+
+      <p>Estou desenvolvendo um aplicativo para gestão de compras de supermercado. Ele tem funcionalidades de leitura
+        de
+        notas fiscais, categorização automática e permite explorar os dados através utilizando um Agente de IA.</p>
+
+      <a href="https://usefolha.com">Ver projeto →</a>
+    </div>
+
+    <div class="project-item">
+      <h3>Flappy CPP</h3>
+
+      <p>
+        Sempre gostei muito de mexer com embarcado e nesse projeto eu desenvolvi flappy bird em C++ para a placa
+        TPico-C3,
+        utilizando um display ST7789V.
+      </p>
+
+      <a href="https://github.com/joserodriguesjr/flappy-cpp">Ver projeto →</a>
+    </div>
+
+  </main>
+
+</body>
+
+</html>
